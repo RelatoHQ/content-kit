@@ -41,6 +41,8 @@ Walk each rule. Record findings as `(line, rule, severity, message, auto-fixable
 
 **oxford-comma** (error). Serial comma before `and`/`or` in lists of 3+. Auto-fixable: remove the comma. (Only flag when the article's voice is AP style; voice.md may declare Chicago style which keeps the Oxford comma.)
 
+**heading-dependent-opening** (error). A section's first sentence must stand on its own with the heading deleted. Flag any opening that begins with a reply word (`No, Yes, Because, Somewhere, Probably, Mainly, Only, About`), a conjunction (`And, But, So`), or a pronoun whose referent appears only in the heading (`It, They, This, That, These, Those`). Hard to auto-fix; surface the heading and its opening sentence together so the writer can see the dependency. ⚠ This is the commonest failure mode of BLUF: "open with the answer" gets read as "answer the heading", which produces a fragment rather than a sentence.
+
 **heading-case** (error). H2 and H3 headings must be sentence case (only first word and proper nouns capitalized). Auto-fixable.
 
 **em-dash-title** (error). No em dashes in `title` or `seo.title` frontmatter strings. Auto-fixable: replace with comma or colon.

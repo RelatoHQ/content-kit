@@ -58,6 +58,12 @@ Apply every rule in this section. Brand voice from `voice.md` is layered on top.
 
 **BLUF — bottom line up front.** The most important insight goes in the first paragraph or the first sentence of each section. A reader should be able to skim only the first sentence of each section and get the argument.
 
+**A heading is a signpost, not the first half of a sentence.** Every section's opening sentence must stand on its own with the heading deleted. This is the corollary to BLUF and it is where BLUF most often goes wrong: "open with the answer" is not "answer the heading". Three shapes give it away, all of them banned as section openers: a reply word (*No, Yes, Because, Somewhere, Probably, Mainly, Only*), a conjunction (*And, But, So*), and a pronoun whose referent appears only in the heading. That last one is the hardest to see — "It measures how much power you can hold" under "What the 20 minute test actually measures" leans on the heading exactly as hard as "Because" does, it just does not look like it. Name the thing instead.
+
+> **How close does it actually get?**
+> ~~Somewhere between a few watts and about fifty, depending on which study you read.~~
+> The agreement between FTP and a laboratory threshold ranges from a few watts to about fifty.
+
 **MECE — mutually exclusive, collectively exhaustive.** No overlapping sections. No obvious gaps. Each section earns its place in the structure.
 
 **Specific over general.** Name the regulation and article number. Name the survey and sample size. Name the company and the incident date. Name the tool the brand is replacing. Vague is the enemy.

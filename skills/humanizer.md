@@ -80,6 +80,20 @@ AI gerunds pile up like "ensuring," "leveraging," "facilitating," "enabling." Co
 
 AI loves em dashes — sometimes — for emphasis — too much. Universal default: max one em dash per three paragraphs. None in headlines or SEO titles. If voice.md bans them entirely, follow that.
 
+### Headings treated as the first half of a sentence
+
+A section opens with a reply to its own heading instead of a sentence that stands on its own. Models do this constantly, because a heading is right there in the context window and reads like a question that was just asked. A human skim-reading the body alone hits a fragment.
+
+Flag any section whose first sentence begins with a reply word (*No, Yes, Because, Somewhere, Probably, Mainly, Only, About*), a conjunction (*And, But, So*), or a pronoun whose referent appears only in the heading (*It, They, This, That*).
+
+- ✗ **How close does it actually get?** / "Somewhere between a few watts and about fifty."
+- ✗ **So is FTP useless?** / "No, and anyone telling you so is overcorrecting."
+- ✗ **What the 20 minute test measures** / "It measures how much power you can hold."
+- ✓ "The agreement between FTP and a laboratory threshold ranges from a few watts to about fifty."
+- ✓ "FTP remains a reasonable anchor, and anyone calling it useless is overcorrecting."
+
+Delete the heading and read the paragraph. If it no longer parses, rewrite the opening sentence rather than the heading.
+
 ### Conjunctive throat-clearing
 
 | Pattern | Fix |
